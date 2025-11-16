@@ -30,7 +30,7 @@ Er durchsucht mehrere Suchmaschinen parallel nach Domains zu frei wählbaren Key
     2. Wichtigster Link  
     3. Wichtigste E-Mail-Adresse
 - 🖥️ **Tkinter GUI**
-  - Keywords per Eingabefeld
+  - Keywords per Eingabefelder
   - Minimale Kombinationsgröße
   - Max. Ergebnisse pro Engine
   - Ergebnis-Tabelle mit Scrollbar
